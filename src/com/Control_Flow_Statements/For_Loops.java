@@ -11,8 +11,10 @@ public class For_Loops {
         int n = input.nextInt();
 
         for(int i = 1; i<n; i++) {
-            int num = (i+1)/2;
-            System.out.println(num);
+            if(i%2==0){
+                System.out.println("Even Numbers : " + i);
+            }
+
 
         }
     }
