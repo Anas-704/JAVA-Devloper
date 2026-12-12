@@ -5,17 +5,19 @@ import java.util.Scanner;
 public class Fibonacci {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
-        System.out.println("Enter number n : ");
+        System.out.println("Enter number num : ");
         int num = in.nextInt();
         int a = 0;
         int b = 1;
-        int next = a + b;
+        int count = 2;
 
-        for (int i  = 1 ; i<=num; i++) {
-            next = next + b;
+        while(count<num) {
+            int next = a+b;
+            System.out.println("Fibonacci Number are : " + next);
+            a=b;
             b=next;
-            System.out.println(next);
-
+            count++;
         }
+
     }
 }
